@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-volund-orange: #db4f05;
+  --color-volund-dark: #090600;
+  --color-volund-darker: #191918;
+  --color-volund-light: #ededed;
+  --color-volund-muted: #aaa9a2;
+  --color-volund-subtle: #353532;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #090600;
+  color: #ededed;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Hide scrollbar for team carousel */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Disable all motion for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
